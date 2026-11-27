@@ -1,0 +1,41 @@
+# Data, subject-level fits and intermediate products
+/data/*
+!/data/README.md
+/docs/participants.tsv
+/derivatives/
+/results/*
+!/results/README.md
+!/results/mixture.npz
+!/results/model-comparison.csv
+!/results/score_anova_results.csv
+!/results/score_anova_sensitivity.csv
+!/results/posthoc_results.csv
+!/results/posteriors.sha256
+/release-assets/
+/sbatch/subjects*.txt
+/subjects*.txt
+sub-*/
+*.nii
+*.nii.gz
+*.mat
+*.fig
+*.flag
+*.asv
+*.m~
+spm_*.ps
+# Local environment, job logs and caches
+logs/
+*.log
+*.out
+*.err
+slurm-*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+* 2.*
+* 2/
